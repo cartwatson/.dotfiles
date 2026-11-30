@@ -15,7 +15,7 @@ let
     prometheus  = 9090;
   };
 
-  port_collision_check = ports_dict:
+  portCollisionCheck = ports_dict:
     (ports: ports == lib.lists.unique ports) (builtins.attrValues ports_dict);
 
   # secrets management
@@ -45,7 +45,7 @@ in
         message = "pillar.profiles.server.domainName: A domain name is required to enable server";
       }
       {
-        assertion = port_collision_check ports;
+        assertion = portCollisionCheck ports;
         message = "pillar.profiles.server: Server ports must not collide";
       }
     ];
