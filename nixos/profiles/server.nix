@@ -15,8 +15,8 @@ let
     prometheus  = 9090;
   };
 
-  portCollisionCheck = ports_dict:
-    (ports: ports == lib.lists.unique ports) (builtins.attrValues ports_dict);
+  portCollisionCheck = portsDict:
+    (ports: ports == lib.lists.unique ports) (builtins.attrValues portsDict);
 
   # secrets management
   secretManager = user: sopsFile: {
