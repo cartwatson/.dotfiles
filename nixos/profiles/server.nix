@@ -13,6 +13,7 @@ let
     blog        = 8002;
     p-node      = 9001; # prometheus node
     prometheus  = 9090;
+    # tailscale   = 41641; UDP
   };
 
   portCollisionCheck = portsDict:

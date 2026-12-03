@@ -24,5 +24,6 @@
   # boot.initrd.kernelModules = [ "amdgpu" ];
   # hardware.graphics.enable = true;
 
-  # NOTE: on install verify this is the correct version, then delete this comment
-  system.stateVersion = "26.05"; }
+  # TODO: on install verify this is the correct version, then delete this comment
+  system.stateVersion = "26.05";
+}
