@@ -25,7 +25,6 @@ function open_ide() {
   # auto open `nix develop` if available
   if [ -f ./flake.nix ]; then
     tmux send-keys -t "$SESH:$window".1 "nix develop" C-m
-    tmux send-keys -t "$SESH:$window".3 "nix develop" C-m
   fi
 
   if [ -d ./.git ]; then
