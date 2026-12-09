@@ -13,10 +13,11 @@ let
     blog        = 8002;
     p-node      = 9001; # prometheus node
     prometheus  = 9090;
+    # tailscale   = 41641; UDP
   };
 
-  port_collision_check = ports_dict:
-    (ports: ports == lib.lists.unique ports) (builtins.attrValues ports_dict);
+  portCollisionCheck = portsDict:
+    (ports: ports == lib.lists.unique ports) (builtins.attrValues portsDict);
 
   # secrets management
   secretManager = user: sopsFile: {
@@ -45,7 +46,7 @@ in
         message = "pillar.profiles.server.domainName: A domain name is required to enable server";
       }
       {
-        assertion = port_collision_check ports;
+        assertion = portCollisionCheck ports;
         message = "pillar.profiles.server: Server ports must not collide";
       }
     ];
