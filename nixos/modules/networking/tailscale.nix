@@ -40,6 +40,7 @@ in
 
       extraUpFlags = if cfg.ssh.enable then [ "--ssh" ] else [ ];
       extraSetFlags = if cfg.exit-node.enable then [ "--advertise-exit-node" ] else [ ];
+      useRoutingFeatures = if cfg.exit-node.enable then "server" else "client";
     };
   };
 }

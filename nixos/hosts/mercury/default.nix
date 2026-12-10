@@ -19,6 +19,7 @@
       rf.enable = true;
       ctf.enable = true;
       gaming.enable = true;
+      gaming.steam = true;
       gaming.openttd = true;
       gnome.extensions.listOfExtensions = (with pkgs.gnomeExtensions; [
         just-perfection
