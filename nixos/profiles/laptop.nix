@@ -10,7 +10,7 @@ in
 
   config = lib.mkIf cfg.enable (
     lib.mkMerge [
-      (lib.mkIf config.pillar.profiles.desktop.desktopEnvironment == "gnome") {
+      (lib.mkIf (config.pillar.profiles.desktop.desktopEnvironment == "gnome") {
         pillar.services.gnome.numWorkspaces = 3;
         pillar.services.gnome.extensions.automoveWindows = [
           "org.gnome.Terminal.desktop:1"
@@ -18,7 +18,7 @@ in
           "chromium-browser.desktop:2"
           "org.gnome.Settings.desktop:3"
         ];
-      }
+      })
     ]
   );
 }
