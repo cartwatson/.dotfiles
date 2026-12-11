@@ -9,13 +9,13 @@
 [alias]
     delete-local-merged = "!git fetch --prune && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs --no-run-if-empty git branch -D"
 
-# personal identity: any github.com remote (https or ssh)
+# github identity
+[url "ssh://git@github.com/"]
+    insteadOf = https://github.com/
 [includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
     path = ~/.dotfiles/gitconfig-github
-[includeIf "hasconfig:remote.*.url:https://github.com/**"]
-    path = ~/.dotfiles/gitconfig-github
 
-# This must be at the end of the file to overwrite settings above
+# work identity, fails silently for non-work machines
 [includeIf "gitdir:~/work/"]
     path = ~/.dotfiles/gitconfig-work
 [includeIf "gitdir:~/sources/"]
