@@ -1,0 +1,22 @@
+[user]
+    useConfigOnly = true
+[pull]
+    rebase = false
+[log]
+    date = iso-strict
+[init]
+    defaultBranch = main
+[alias]
+    delete-local-merged = "!git fetch --prune && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs --no-run-if-empty git branch -D"
+
+# github identity
+[url "ssh://git@github.com/"]
+    insteadOf = https://github.com/
+[includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
+    path = ~/.dotfiles/gitconfig-github
+
+# work identity, fails silently for non-work machines
+[includeIf "gitdir:~/work/"]
+    path = ~/.dotfiles/gitconfig-work
+[includeIf "gitdir:~/sources/"]
+    path = ~/.dotfiles/gitconfig-work
