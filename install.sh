@@ -44,18 +44,11 @@ function symlink_config {
     # create symlinks for files
     failed=0
     print_pending "Creating symlinks for bashrc, aliases, vimconfig, gitconfig..."
-    ln -s "$WORKING_DIR"/bashrc.sh          "$HOME"/.bashrc          || ((failed++))
-    ln -s "$WORKING_DIR"/aliases.sh         "$HOME"/.bash_aliases    || ((failed++))
-    ln -s "$WORKING_DIR"/profile.sh         "$HOME"/.profile         || ((failed++))
-    ln -s "$WORKING_DIR"/vimrc.vim          "$HOME"/.vimrc           || ((failed++))
-    ln -s "$WORKING_DIR"/gitconfig-personal "$HOME"/.gitconfig       || ((failed++))
-
-    # TODO: this should only fire on a work machine lowk
-    # although it's not harmful on a personal machine
-    if [ ! -f ~/work/.gitconfig ]; then
-        # don't create symlink here so this file can be edited
-        cp "$WORKING_DIR"/gitconfig-personal "$HOME"/work/.gitconfig
-    fi
+    ln -s "$WORKING_DIR"/bashrc.sh  "$HOME"/.bashrc       || ((failed++))
+    ln -s "$WORKING_DIR"/aliases.sh "$HOME"/.bash_aliases || ((failed++))
+    ln -s "$WORKING_DIR"/profile.sh "$HOME"/.profile      || ((failed++))
+    ln -s "$WORKING_DIR"/vimrc.vim  "$HOME"/.vimrc        || ((failed++))
+    ln -s "$WORKING_DIR"/gitconfig  "$HOME"/.gitconfig    || ((failed++))
 
     if [ "$failed" -eq 0 ]; then
         print_success "Created symlinks!"
