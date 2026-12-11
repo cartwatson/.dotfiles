@@ -1,0 +1,23 @@
+# unignore in file picker and global search
+!.env
+!.gitignore
+!.gitattributes
+
+# ignore binary file types
+## images
+*.png
+*.jpg
+*.jpeg
+*.gif
+## documents
+*.pdf
+*.doc
+*.docx
+## Archive
+*.zip
+*.tar
+*.gz
+
+# ignore nix closure
+result
+result-*
