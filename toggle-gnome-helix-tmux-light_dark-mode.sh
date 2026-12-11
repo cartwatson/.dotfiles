@@ -39,7 +39,7 @@ function set_helix() {
   swapto=$2
 
   echo "Setting Helix..."
-  sed -i "s#$current#$swapto#g" "$HOME/.dotfiles/helix/config.toml"
+  sed -i "s#$current#$swapto#g" "$HOME/.dotfiles/nixos/modules/editors/helix/config.toml"
 
   # reload helix
   pkill -USR1 hx

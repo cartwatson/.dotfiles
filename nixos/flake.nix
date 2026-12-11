@@ -76,7 +76,7 @@
           imports = [
             ./modules/desktop
             ./modules/editors/tmux
-            ./modules/editors/helix.nix
+            ./modules/editors/helix
             ./modules/networking/tailscale.nix
             ./profiles/common/base.nix
             ./profiles/desktop.nix
@@ -90,7 +90,7 @@
       };
 
       # export package lists for non-NixOS consumers (e.g. buildEnv)
-      lib.lspPackages = import ./modules/editors/lsp-packages.nix;
+      lib.lspPackages = import ./modules/editors/helix/lsp-packages.nix;
 
       # nix develop .#network-debug
       devShells.${system} = {
