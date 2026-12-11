@@ -38,7 +38,7 @@ in
     systemd.tmpfiles.rules = [
       "L+ ${homedir}/.bashrc                      -   -       -      - ${basedir}/users/cwatson/bashrc.sh"
       "L+ ${homedir}/.bash_aliases                -   -       -      - ${basedir}/users/cwatson/aliases.sh"
-      "L+ ${homedir}/.profile                -   -       -      - ${basedir}/users/cwatson/profile.sh"
+      "L+ ${homedir}/.profile                     -   -       -      - ${basedir}/users/cwatson/profile.sh"
       "L+ ${homedir}/.gitconfig                   -   -       -      - ${basedir}/users/cwatson/gitconfig" # this file has hardcoded `~/.dotfiles` references
       "L+ ${homedir}/.vimrc                       -   -       -      - ${basedir}/users/cwatson/vimrc.vim"
       "f  ${homedir}/.hushlogin                   664 cwatson users"
