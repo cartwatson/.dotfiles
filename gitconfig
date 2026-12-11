@@ -11,9 +11,9 @@
 
 # personal identity: any github.com remote (https or ssh)
 [includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
-    path = ~/.dotfiles/gitconfig-personal
+    path = ~/.dotfiles/gitconfig-github
 [includeIf "hasconfig:remote.*.url:https://github.com/**"]
-    path = ~/.dotfiles/gitconfig-personal
+    path = ~/.dotfiles/gitconfig-github
 
 # This must be at the end of the file to overwrite settings above
 [includeIf "gitdir:~/work/"]
