@@ -1,6 +1,5 @@
 [user]
-    email = 54688033+cartwatson@users.noreply.github.com
-    name = Carter Watson
+    useConfigOnly = true
 [pull]
     rebase = false
 [log]
@@ -9,6 +8,12 @@
     defaultBranch = main
 [alias]
     delete-local-merged = "!git fetch --prune && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs --no-run-if-empty git branch -D"
+
+# personal identity: any github.com remote (https or ssh)
+[includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
+    path = ~/.dotfiles/gitconfig-personal
+[includeIf "hasconfig:remote.*.url:https://github.com/**"]
+    path = ~/.dotfiles/gitconfig-personal
 
 # This must be at the end of the file to overwrite settings above
 [includeIf "gitdir:~/work/"]
