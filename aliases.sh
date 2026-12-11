@@ -6,8 +6,8 @@
 ###############################################################################
 
 ## bash
-alias cdm="clear; cd $HOME/personal"
-alias cds="clear; cd $HOME/personal/idx"
+alias cdm="clear; cd $HOME/repos"
+alias cds="clear; cd $HOME/repos/idx"
 alias cdw="clear; cd $HOME/work"
 alias cdd="clear; cd $HOME/.dotfiles"
 alias ll="ls -AlvhG --group-directories-first --color=always --time-style=long-iso"
