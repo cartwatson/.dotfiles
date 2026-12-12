@@ -16,8 +16,9 @@
       desktop.enable = true;
     };
     services = {
-      rf.enable = true;
-      ctf.enable = true;
+      # disabled for now to stop machines from rebuilding the world while 26.11 gets sorted
+      # rf.enable = true;
+      # ctf.enable = true;
       gaming.enable = true;
       gaming.steam = true;
       gaming.openttd = true;

@@ -4,7 +4,7 @@ with pkgs; [
   # languages
   bash-language-server
   typescript-language-server
-  python312Packages.python-lsp-server
+  python314Packages.python-lsp-server # NOTE: needs occasional updating
   rust-analyzer
   gopls
   protols # protobuf
