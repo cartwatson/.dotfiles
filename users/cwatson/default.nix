@@ -44,6 +44,7 @@ in
       "f  ${homedir}/.hushlogin                   664 cwatson users"
     ]
     ++ lib.lists.optionals cfg.helix.enable [
+      "d  ${homedir}/.config                      -   cwatson users"
       "d  ${homedir}/.config/helix                -   cwatson users"
       "L+ ${homedir}/.config/helix/config.toml    -   -       -      - ${basedir}/modules/editors/helix/config.toml"
       "L+ ${homedir}/.config/helix/ignore         -   -       -      - ${basedir}/modules/editors/helix/ignore"
