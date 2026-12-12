@@ -55,10 +55,14 @@ in
     ]
     ++ lib.lists.optionals cfgDesktop.enable [
       "d  ${homedir}/repos                        755 cwatson users"
+      "d  ${homedir}/repos/testing-grounds        755 cwatson users"
     ]
     ++ lib.lists.optionals (cfgDesktop.enable && !cfgDesktop.personal) [
       # work machines
+      # TODO: this will not work on a work machine because it doesn't take the user as an option
+      # it's assuming that the work user will also be cwatson which is not likely
       "d  ${homedir}/work                         755 cwatson users"
+      "d  ${homedir}/work/testing-grounds         755 cwatson users"
       "f  ${homedir}/.bashrc_machine.sh           664 cwatson users" # nothing imperitive on servers
       "f  ${homedir}/.bash_aliases_machine.sh     664 cwatson users" # nothing imperitive on servers
     ];
