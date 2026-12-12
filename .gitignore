@@ -1,5 +1,3 @@
-nixos/nix-iso
-
 # ignore work related files
 modules/editors/tmux/sessions/work.sh
 users/cwatson/gitconfig-work
