@@ -43,6 +43,12 @@ packages = (with pkgs; [
   - jellyfin
   - restic server (repos for FAN users)
   - recipes repo
+  - cachix, builds everything nightly
+
+## Updating
+
+- remove any pins to unstable
+- checkon `python314Packages.python-lsp-server` in [lsp-packages](modules/editors/helix/lsp-packages.nix)
 
 ## For Non-NixOS machines
 
