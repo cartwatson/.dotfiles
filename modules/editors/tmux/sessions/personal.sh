@@ -8,9 +8,9 @@ tmux has-session -t "$SESH" 2>/dev/null
 if [ $? != 0 ]; then
   window="idx"
   tmux new-session   -d -s "$SESH" -n "$window"
-  tmux send-keys     -t "$SESH:$window".1 "cd $HOME/personal/idx" C-m
-  tmux split-window  -t "$SESH:$window".1 -h -c "$HOME/personal/idx"
-  tmux split-window  -t "$SESH:$window".1 -v -c "$HOME/personal/idx"
+  tmux send-keys     -t "$SESH:$window".1 "cd $HOME/repos/idx" C-m
+  tmux split-window  -t "$SESH:$window".1 -h -c "$HOME/repos/idx"
+  tmux split-window  -t "$SESH:$window".1 -v -c "$HOME/repos/idx"
   tmux send-keys     -t "$SESH:$window".3 "hx ." C-m
 
   window="btop"

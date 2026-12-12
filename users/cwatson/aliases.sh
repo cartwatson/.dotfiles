@@ -6,8 +6,8 @@
 ###############################################################################
 
 ## bash
-alias cdm="clear; cd $HOME/personal"
-alias cds="clear; cd $HOME/personal/idx"
+alias cdm="clear; cd $HOME/repos"
+alias cds="clear; cd $HOME/repos/idx"
 alias cdw="clear; cd $HOME/work"
 alias cdd="clear; cd $HOME/.dotfiles"
 alias ll="ls -AlvhG --group-directories-first --color=always --time-style=long-iso"
@@ -15,9 +15,9 @@ alias mkdir="mkdir -p"
 alias sbr="source $HOME/.bashrc"
 
 ## tmux
-alias  tp="$HOME/.dotfiles/nixos/modules/editors/tmux/sessions/personal.sh"
-alias  tw="$HOME/.dotfiles/nixos/modules/editors/tmux/sessions/work.sh"
-alias ide="$HOME/.dotfiles/nixos/modules/editors/tmux/sessions/windows/ide.sh"
+alias  tp="$HOME/.dotfiles/modules/editors/tmux/sessions/personal.sh"
+alias  tw="$HOME/.dotfiles/modules/editors/tmux/sessions/work.sh"
+alias ide="$HOME/.dotfiles/modules/editors/tmux/sessions/windows/ide.sh"
 alias tls="tmux list-sessions"
 function tks() {
     if [ -n "$1" ]; then
@@ -73,7 +73,6 @@ alias clear="clear -x" # don't clear scroll
 ## misc
 alias zip="tar -czf"
 alias untar="tar -xvzf"
-alias toggle-theme="$HOME/.dotfiles/toggle-gnome-helix-tmux-light_dark-mode.sh"
 alias jfu="journalctl --output=short-iso --follow --unit"
 # nonsense for jfu auto completetion
 _jfu_complete() {

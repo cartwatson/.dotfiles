@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./cwatson.nix
+    ./cwatson
     ./wwatson.nix
     ./jgordon.nix
   ];

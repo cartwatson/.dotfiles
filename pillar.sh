@@ -11,7 +11,7 @@ CLEANUP="false"
 
 MENU="true"
 
-NIXOS_DIRECTORY="$HOME/.dotfiles/nixos"
+NIXOS_DIRECTORY="$HOME/.dotfiles"
 
 function help_message() {
   echo -e "Script to auto rebuild NixOS systems\n"
@@ -26,7 +26,7 @@ function help_message() {
 
 function generate_iso() {
   # attempt to build, if successful, attempt to burn to disk
-  nix build .#nixosConfigurations.live-iso.config.system.build.isoImage --out-link nix-iso
+  nix build .#nixosConfigurations.live-iso.config.system.build.isoImage --out-link pillar-iso
   echo ""
   echo "=== BURNING ISO ==="
   echo ""
@@ -92,7 +92,7 @@ function update_hardware() {
   echo "UPDATING HARDWARE CONFIG..."
   # regenerate HW config and template config, rm template config
   sudo nixos-generate-config --dir "$NIXOS_DIRECTORY/hosts/$HOSTNAME"
-  sudo rm "$HOME/.dotfiles/nixos/hosts/$HOSTNAME/configuration.nix"
+  sudo rm "$NIXOS_DIRECTORY/hosts/$HOSTNAME/configuration.nix"
   echo "DONE UPDATING HARDWARE CONFIG"
   echo
 }

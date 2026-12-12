@@ -46,7 +46,7 @@
 
   # TODO: this isn't very clean lowk
   programs.bash.interactiveShellInit = ''
-    alias pillar="$HOME/.dotfiles/nixos/rebuild.sh"
+    alias pillar="$HOME/.dotfiles/pillar.sh"
   '';
 
   nixpkgs.config.allowUnfree = true;

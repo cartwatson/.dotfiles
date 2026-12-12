@@ -38,7 +38,7 @@ in
       upgrade = false; # don't pull in updates not in flake
       persistent = true; # if powered down during window. Upgrade when back online
       dates = "*-*-* ${cfg.updateTime}:00";
-      flake = "github:cartwatson/.dotfiles?dir=nixos";
+      flake = "github:cartwatson/.dotfiles";
 
       allowReboot = true; # Reboots ONLY if the kernel/boot loader changes
       rebootWindow.lower = lowerTime cfg.updateTime;
