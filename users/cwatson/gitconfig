@@ -13,10 +13,10 @@
 [url "ssh://git@github.com/"]
     insteadOf = https://github.com/
 [includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
-    path = ~/.dotfiles/gitconfig-github
+    path = ~/.dotfiles/users/cwatson/gitconfig-github
 
 # work identity, fails silently for non-work machines
 [includeIf "gitdir:~/work/"]
-    path = ~/.dotfiles/gitconfig-work
+    path = ~/.dotfiles/users/cwatson/gitconfig-work
 [includeIf "gitdir:~/sources/"]
-    path = ~/.dotfiles/gitconfig-work
+    path = ~/.dotfiles/users/cwatson/gitconfig-work
