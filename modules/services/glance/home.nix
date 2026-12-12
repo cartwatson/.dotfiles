@@ -55,13 +55,14 @@
                   ];
                 }
                 {
-                  title = "Finance";
+                  title = "Bike Shoppin'";
                   color = "\${GRUVBOX_BLUE}";
                   links = [
-                    { title = "Sofi"; url = "https://login.sofi.com/" ; }
-                    { title = "Chase"; url = "https://chase.com/" ; }
-                    { title = "Discover"; url = "https://www.discover.com/" ; }
-                    { title = "Wells Fargo"; url = "https://wellsfargo.com/" ; }
+                    { title = "Jenson"; url = "https://www.jensonusa.com/" ; }
+                    { title = "Performance Bicycle"; url = "" ; }
+                    { title = "PinkBike"; url = "https://www.pinkbike.com/buysell/" ; }
+                    { title = "Buycycle"; url = "https://buycycle.com/en-us" ; }
+                    { title = "FB Marketplace"; url = "https://www.facebook.com/%2Fmarketplace/" ; }
                   ];
                 }
               ];
