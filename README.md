@@ -43,3 +43,7 @@ packages = (with pkgs; [
   - jellyfin
   - restic server (repos for FAN users)
   - recipes repo
+
+## For Non-NixOS machines
+
+uhhh symlink some files I guess, probably install nix and pull some package sets
