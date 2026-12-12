@@ -11,7 +11,7 @@ CLEANUP="false"
 
 MENU="true"
 
-NIXOS_DIRECTORY="$HOME/.dotfiles/nixos"
+NIXOS_DIRECTORY="$HOME/.dotfiles"
 
 function help_message() {
   echo -e "Script to auto rebuild NixOS systems\n"
