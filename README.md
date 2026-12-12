@@ -2,7 +2,7 @@
 
 ## Description
 
-Repo to contain all config files for my machines, mostly focused on `nixos/` which creates all my NixOS machines.
+Repo to contain all config files for my NixOS machines.
 
 Named `pillar` for the Pillars of Creation, which create celestial objects (which all devices are named after).
 
@@ -10,7 +10,7 @@ Named `pillar` for the Pillars of Creation, which create celestial objects (whic
 
 - install NixOS
 - clone this repo
-- run `./install.sh`
+- create a new host and configure as needed
 - [module config](./modules/README.md)
 
 ## Common Patterns
