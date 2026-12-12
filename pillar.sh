@@ -26,7 +26,7 @@ function help_message() {
 
 function generate_iso() {
   # attempt to build, if successful, attempt to burn to disk
-  nix build .#nixosConfigurations.live-iso.config.system.build.isoImage --out-link nix-iso
+  nix build .#nixosConfigurations.live-iso.config.system.build.isoImage --out-link pillar-iso
   echo ""
   echo "=== BURNING ISO ==="
   echo ""
