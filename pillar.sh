@@ -92,7 +92,7 @@ function update_hardware() {
   echo "UPDATING HARDWARE CONFIG..."
   # regenerate HW config and template config, rm template config
   sudo nixos-generate-config --dir "$NIXOS_DIRECTORY/hosts/$HOSTNAME"
-  sudo rm "$HOME/.dotfiles/nixos/hosts/$HOSTNAME/configuration.nix"
+  sudo rm "$NIXOS_DIRECTORY/hosts/$HOSTNAME/configuration.nix"
   echo "DONE UPDATING HARDWARE CONFIG"
   echo
 }
