@@ -16,9 +16,16 @@
               title = "SelfHosted";
               groups = [
                 {
+                  title = "Admin";
                   color = "\${GRUVBOX_RED}";
                   links = [
                     { title = "Logs"; url = "https://logs.jjwatson.dev" ; }
+                  ];
+                }
+                {
+                  title = "Watson";
+                  color = "\${GRUVBOX_PURPLE}";
+                  links = [
                     { title = "Budget"; url = "https://budget.jjwatson.dev" ; }
                   ];
                 }
@@ -26,43 +33,33 @@
             }
             {
               type = "bookmarks";
+              title = "Cycling";
               groups = [
                 {
-                  title = "General";
                   color = "\${GRUVBOX_RED}";
                   links = [
-                    { title = "Gmail"; url = "https://mail.google.com/mail/u/0/" ; }
-                    { title = "Github"; url = "https://github.com/" ; }
-                    { title = "Bitwarden"; url = "https://vault.bitwarden.com/#/vault" ; }
-                  ];
-                }
-                {
-                  title = "Social";
-                  color = "\${GRUVBOX_PURPLE}";
-                  links = [
-                    { title = "LinkedIn"; url = "https://linkedin.com/" ; }
-                    { title = "YouTube"; url = "https://youtube.com/" ; }
-                    { title = "Instagram"; url = "https://instagram.com/" ; }
-                    { title = "Twitter"; url = "https://twitter.com/" ; }
-                    { title = "MC Wordle"; url = "https://www.mcdle.net/" ; }
-                  ];
-                }
-                {
-                  title = "Forums";
-                  color = "\${GRUVBOX_ORANGE}";
-                  links = [
-                    { title = "NixOS Discourse"; url = "https://discourse.nixos.org/" ; }
-                  ];
-                }
-                {
-                  title = "Bike Shoppin'";
-                  color = "\${GRUVBOX_BLUE}";
-                  links = [
-                    { title = "Jenson"; url = "https://www.jensonusa.com/" ; }
-                    { title = "Performance Bicycle"; url = "" ; }
-                    { title = "PinkBike"; url = "https://www.pinkbike.com/buysell/" ; }
-                    { title = "Buycycle"; url = "https://buycycle.com/en-us" ; }
-                    { title = "FB Marketplace"; url = "https://www.facebook.com/%2Fmarketplace/" ; }
+                    {
+                      title = "Shoppin'";
+                      color = "\${GRUVBOX_RED}";
+                      links = [
+                        { title = "Jenson"; url = "https://www.jensonusa.com/" ; }
+                        { title = "Performance Bicycle"; url = "" ; }
+                        { title = "PinkBike"; url = "https://www.pinkbike.com/buysell/" ; }
+                        { title = "Buycycle"; url = "https://buycycle.com/en-us" ; }
+                        { title = "FB Marketplace"; url = "https://www.facebook.com/%2Fmarketplace/" ; }
+                        { title = "ENVE Stickers"; url = "https://www.slikgraphics.com/make/enve/" ; }
+                      ];
+                    }
+                    {
+                      title = "Wrenchin'";
+                      color = "\${GRUVBOX_PURPLE}";
+                      links = [
+                        { title = "Shimano Manuals"; url = "https://si.shimano.com/en/" ; }
+                        { title = "Shimano Torque Chart"; url = "https://si.shimano.com/en/pdfs/dm/TORQUE/DM-TORQUE-00-ENG.pdf" ; }
+                        { title = "ENVE Melee V1"; url = "https://support.enve.com/hc/en-us/sections/7486829607195-Melee-view-all" ; }
+                        { title = "Specialized Aethos Gen 1 (only works on mercury)"; url = "file:///home/cwatson/Downloads/SpecializedAethosGen1-Manual.pdf" ; }
+                      ];
+                    }
                   ];
                 }
               ];
